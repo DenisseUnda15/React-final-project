@@ -1,0 +1,54 @@
+*{
+  box-sizing: border-box;
+}
+.home {
+  width: 100%;
+  max-width: 1200px;
+  padding: 10px;
+
+}
+.home .img{
+  max-width: 1100px;
+}
+.home__main{
+  margin: auto;
+  width:100%;
+  min-height: 50vh;
+  min-width: 50vw;
+  
+}
+.home__main-search{
+  width:100%;
+  display: flex;
+  align-items: center;
+  place-content: center;
+}
+.input{
+  border-radius: 20px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.24);
+  border-color: transparent;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+}
+.home-btn{
+    border-radius: 24px;
+    background-color: transparent;
+    font-size:medium;
+    padding: 6px 10px;
+    font-size: 1rem;
+    border: transparent;
+}
+
+.home-btn icon{
+    color: gray
+
+}
+.home-btn:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+.home-btn:hover .icon:hover{
+    color: gold;
+}

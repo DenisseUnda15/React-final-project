@@ -1,0 +1,9 @@
+*{
+  box-sizing: border-box;
+ }
+ 
+ #root{
+  background-image: linear-gradient(#dbd8d87e, #6b61617e), url("./assets/bkground.png");
+  mask-size: contain;
+  
+ }
